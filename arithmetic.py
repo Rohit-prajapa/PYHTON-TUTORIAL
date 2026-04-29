@@ -1,0 +1,10 @@
+a=100
+b=3
+sum=a+b
+print(sum)
+diff=a-b
+print(diff)
+mul=a*b
+print(mul)
+div=a/b
+print(div)

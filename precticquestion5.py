@@ -1,0 +1,8 @@
+# name=input("enter your name ")
+# print("welcome",name)
+name=input("enter the name")
+age=int(input("enter your age"))
+marks=float(input("enter your marks"))
+print(name)
+print(age)
+print(marks)

@@ -1,0 +1,5 @@
+p=float(input("enter the value of principal"))
+r=float(input("enter the value of rate:"))
+t=float(input("enter the value of time"))
+si=((p*r*t)/100)
+print("the simple interest is ", si)

@@ -1,0 +1,5 @@
+tup=(1,2,3,4,1,3,4)
+print(tup)
+print(tup.index(1))
+print(tup.index(3))
+print(tup.count(1))

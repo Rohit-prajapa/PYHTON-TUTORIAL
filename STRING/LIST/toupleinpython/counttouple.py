@@ -1,0 +1,7 @@
+grade=("C","A","D","A","B","B","A")
+print(grade)
+print(grade.count("A"))
+grade_list=list(grade)
+print(grade_list)
+grade_list.sort()
+print(grade_list)

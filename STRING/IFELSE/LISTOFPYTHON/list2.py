@@ -1,0 +1,9 @@
+marks=[84,78,92,75,90]
+print(marks)
+print(marks[0])
+print(marks[1])
+print(marks[2])
+print(marks[3])
+print(marks[4])
+print(type(marks))
+print(len(marks))

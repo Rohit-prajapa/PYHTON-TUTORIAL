@@ -1,0 +1,5 @@
+print("hello world")
+print("rohit prajapati")
+print("my age is 20")
+print(23)
+print(35+28)
